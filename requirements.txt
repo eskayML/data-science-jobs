@@ -1,0 +1,4 @@
+camoufox==0.1.0
+playwright
+asyncio
+pytest-playwright

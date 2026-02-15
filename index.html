@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Job Board</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .job-card:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+        <header class="mb-8 flex justify-between items-center">
+            <div>
+                <h1 class="text-3xl font-bold text-blue-600">Data Science Jobs</h1>
+                <p class="text-gray-500 mt-1">Fresh remote roles scraped weekly.</p>
+            </div>
+            <div class="text-sm text-gray-400">
+                Last updated: <span id="last-updated">Loading...</span>
+            </div>
+        </header>
+
+        <div id="loading" class="text-center py-10">
+            <div class="inline-block animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600"></div>
+            <p class="mt-2 text-gray-500">Fetching jobs...</p>
+        </div>
+
+        <div id="jobs-container" class="space-y-4 hidden">
+            <!-- Jobs will be injected here -->
+        </div>
+
+        <footer class="mt-12 text-center text-sm text-gray-400">
+            Automated scraping pipeline via GitHub Actions.
+        </footer>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            // Fetch the jobs data
+            $.getJSON('data/jobs.json', function(data) {
+                $('#loading').hide();
+                $('#jobs-container').removeClass('hidden');
+                
+                // Sort by date added (assuming newer is appended last for now, or use a date field if added)
+                // For now, just reverse to show newest first
+                const jobs = data.reverse(); 
+
+                // Update timestamp (mock for now, ideally data has a metadata field)
+                $('#last-updated').text(new Date().toLocaleDateString());
+
+                if (jobs.length === 0) {
+                    $('#jobs-container').html('<p class="text-center text-gray-500">No jobs found.</p>');
+                    return;
+                }
+
+                jobs.forEach(job => {
+                    const card = `
+                        <div class="job-card bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-200">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h2 class="text-xl font-semibold text-gray-800">
+                                        <a href="${job.url}" target="_blank" class="hover:text-blue-600 hover:underline">
+                                            ${job.title}
+                                        </a>
+                                    </h2>
+                                    <div class="flex items-center mt-2 text-sm text-gray-600 space-x-4">
+                                        <span class="flex items-center">
+                                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                                            ${job.company}
+                                        </span>
+                                        <span class="flex items-center">
+                                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                            ${job.location}
+                                        </span>
+                                    </div>
+                                </div>
+                                <a href="${job.url}" target="_blank" class="px-4 py-2 bg-blue-50 text-blue-600 rounded-md text-sm font-medium hover:bg-blue-100 transition-colors">
+                                    Apply
+                                </a>
+                            </div>
+                            <p class="mt-4 text-gray-600 text-sm leading-relaxed line-clamp-2">
+                                ${job.description_snippet || job.description || 'No description available.'}
+                            </p>
+                            <div class="mt-3 text-xs text-gray-400">
+                                Source: ${job.source_dork || 'Direct Search'}
+                            </div>
+                        </div>
+                    `;
+                    $('#jobs-container').append(card);
+                });
+            }).fail(function() {
+                $('#loading').html('<p class="text-red-500">Failed to load jobs data.</p>');
+            });
+        });
+    </script>
+</body>
+</html>
