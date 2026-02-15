@@ -1,1 +1,254 @@
-[{"title": "Data Scientist", "company": "Sleeper", "location": "Remote, United States", "url": "https://jobs.ashbyhq.com/sleeper/3f808c80-c4c1-4c3d-9549-628b6ff5dc11", "description_snippet": "Sleeper is seeking a sharp, curious, and collaborative Data Scientist..."}, {"title": "\ud83d\udcc8 Data Scientist (Senior)", "company": "Clubhouse", "location": "Remote (US)", "url": "https://jobs.ashbyhq.com/clubhouse/82ed6578-4608-4b01-bab5-95e561d11932", "description_snippet": "As a member of our team, you can expect competitive base pay..."}, {"title": "Senior Data Engineer - Data Platform and Analytics", "company": "Worldly", "location": "United States - Remote", "url": "https://jobs.ashbyhq.com/worldly/0341cbdd-121e-488b-9218-08c8418fe346", "description_snippet": "Worldly is hiring a hands-on data engineer with a passion for sustainability..."}, {"title": "Data Scientist IV (Remote)", "company": "Jobgether", "location": "Remote, Asia", "url": "https://jobs.lever.co/jobgether/441a076f-8580-4c91-b49d-ecc8522424f5", "description_snippet": "Extensive technical expertise in data science; Experience in machine learning..."}, {"title": "Senior Data Scientist (Remote)", "company": "Jobgether", "location": "Remote", "url": "https://jobs.lever.co/jobgether/39be5c60-2fe5-4a77-b8ce-35a8f18f753d", "description_snippet": "5+ years of industry experience delivering impactful analyses..."}, {"title": "Data Scientist - Pathpoint", "company": "Pathpoint", "location": "Remote", "url": "https://jobs.lever.co/pathpoint/fde294ee-399e-480a-a1d6-c078720c00aa", "description_snippet": "Bachelor's degree in a quantitative field (e.g., Mathematics, Statistics, Data Science..."}, {"title": "Data Scientist I - User Fraud", "company": "Spotify", "location": "London / Stockholm", "url": "https://jobs.lever.co/spotify/a52081f6-0535-4645-9b87-dae79148ff9e", "description_snippet": "Build data science and machine learning solutions to enable..."}, {"title": "Senior Machine Learning Operations Engineer (Remote)", "company": "The Athletic", "location": "Remote (US/Canada)", "url": "https://jobs.lever.co/theathletic/131761d5-4711-4afc-bd7c-37070952ad45", "description_snippet": "This role is 100% remote for candidates currently residing in either the United States or Canada..."}, {"title": "Director, AI & Data Science", "company": "LRN Corporation", "location": "Remote (UK, US, India)", "url": "https://apply.workable.com/lrn-corporation/j/4241FBAD99", "description_snippet": "Position: Director, AI & Data Science. Location: Remote UK, US or India..."}, {"title": "Senior AI Data Scientist", "company": "MLabs", "location": "Remote - USA, Europe", "url": "https://apply.workable.com/mlabs/j/6256CD625C", "description_snippet": "6+ years in data science, applied ML, or AI-focused software roles..."}, {"title": "Senior Data Scientist", "company": "Booksy", "location": "Remote", "url": "https://apply.workable.com/booksy-1/j/3B194949DF", "description_snippet": "As a Senior Data Scientist, reporting to the Head of Data Science..."}, {"title": "Data Engineer", "company": "Fuku", "location": "Remote", "url": "https://apply.workable.com/fuku/j/DA42226CD4", "description_snippet": "Data Engineer (Remote) Location & Work Arrangement - Remote..."}, {"title": "Full-Stack Data Engineer (SA Remote)", "company": "NIVA Health", "location": "Remote (SA)", "url": "https://apply.workable.com/niva-health-2/j/7A9F0181D2", "description_snippet": "You have 2+ years' experience in data engineering, analytics engineering..."}, {"title": "Lead Data Scientist - GenAI", "company": "Blend360", "location": "Hybrid/Remote (India)", "url": "https://jobs.smartrecruiters.com/Blend360/744000109155861-lead-data-scientist-genai", "description_snippet": "Hyderabad, India Employees work in a hybrid mode 3 Days Work From Office and 2 Days Remote..."}, {"title": "Senior Staff Engineer, Machine learning", "company": "Nagarro", "location": "Remote, India", "url": "https://www.smartrecruiters.com/Nagarro1/744000109195721-senior-staff-engineer-machine-learning", "description_snippet": "Senior Staff Engineer, Data Science. Remote, India..."}, {"title": "Senior Data Analyst", "company": "Trustonic", "location": "Remote", "url": "https://jobs.smartrecruiters.com/Trustonic/744000109162610-senior-data-analyst", "description_snippet": "Remote working arrangements to support your lifestyle..."}, {"title": "Senior Data Delivery Expert", "company": "AbbVie", "location": "Hybrid/Remote (USA)", "url": "https://jobs.smartrecruiters.com/AbbVie/3743990011645466-senior-data-delivery-expert-global-commercial-business-technology-solutions-", "description_snippet": "Mettawa, IL, USA Employees work in a hybrid mode 3 days a week/ 2 days WFH/remote..."}, {"title": "Principal Machine Learning Engineer", "company": "ServiceNow", "location": "Flexible/Remote", "url": "https://jobs.smartrecruiters.com/ServiceNow/744000108873105-principal-machine-learning-engineer-gai-search-relevance-ranking-moveworks", "description_snippet": "Work personas (flexible, remote, or required in office)..."}, {"title": "Senior Policy Consultant", "company": "Aurrera Health Group", "location": "Remote (US)", "url": "https://jobs.jobvite.com/aurreahealth/job/o5hEzfwj", "description_snippet": "Experience in data science... Aurrera Health Group is a fully remote organization..."}, {"title": "Low Code Java Developer", "company": "Synergy BIS", "location": "Remote, United States", "url": "https://jobs.jobvite.com/synergy/job/of8Fzfwl", "description_snippet": "A BS degree in Information Technology, Cybersecurity, Data Science..."}]
+[
+    {
+        "title": "Data Scientist",
+        "company": "Sleeper",
+        "location": "Remote, United States",
+        "url": "https://jobs.ashbyhq.com/sleeper/3f808c80-c4c1-4c3d-9549-628b6ff5dc11",
+        "description_snippet": "Sleeper is seeking a sharp, curious, and collaborative Data Scientist...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "📈 Data Scientist (Senior)",
+        "company": "Clubhouse",
+        "location": "Remote (US)",
+        "url": "https://jobs.ashbyhq.com/clubhouse/82ed6578-4608-4b01-bab5-95e561d11932",
+        "description_snippet": "As a member of our team, you can expect competitive base pay...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Data Engineer - Data Platform and Analytics",
+        "company": "Worldly",
+        "location": "United States - Remote",
+        "url": "https://jobs.ashbyhq.com/worldly/0341cbdd-121e-488b-9218-08c8418fe346",
+        "description_snippet": "Worldly is hiring a hands-on data engineer with a passion for sustainability...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Engineer @ Enode",
+        "company": "Enode",
+        "location": "Remote-first (Europe)",
+        "url": "https://jobs.ashbyhq.com/enode/dd7343a9-a9ff-4f86-8cfd-3a921e94da4b",
+        "description_snippet": "Own and evolve Enode's data platform while partnering on data science...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Scientist | AI & ML Ops",
+        "company": "Addi",
+        "location": "Remote",
+        "url": "https://jobs.ashbyhq.com/addi/32d77400-52dd-40c4-95dd-8578cb7bbca8",
+        "description_snippet": "Proven ability to frame business problems into data science solutions...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Science Manager",
+        "company": "Relay Technologies",
+        "location": "Hybrid/Remote",
+        "url": "https://jobs.ashbyhq.com/relay/088b3a5d-24cb-45c8-bb86-74df4c194803",
+        "description_snippet": "Lead a team of six data scientists working on core product initiatives...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Scientist IV (Remote)",
+        "company": "Jobgether",
+        "location": "Remote, Asia",
+        "url": "https://jobs.lever.co/jobgether/441a076f-8580-4c91-b49d-ecc8522424f5",
+        "description_snippet": "Extensive technical expertise in data science; Experience in machine learning...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Data Scientist (Remote)",
+        "company": "Jobgether",
+        "location": "Remote",
+        "url": "https://jobs.lever.co/jobgether/39be5c60-2fe5-4a77-b8ce-35a8f18f753d",
+        "description_snippet": "5+ years of industry experience delivering impactful analyses...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Scientist - Pathpoint",
+        "company": "Pathpoint",
+        "location": "Remote",
+        "url": "https://jobs.lever.co/pathpoint/fde294ee-399e-480a-a1d6-c078720c00aa",
+        "description_snippet": "Bachelor's degree in a quantitative field (e.g., Mathematics, Statistics, Data Science...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Scientist I - User Fraud",
+        "company": "Spotify",
+        "location": "London / Stockholm",
+        "url": "https://jobs.lever.co/spotify/a52081f6-0535-4645-9b87-dae79148ff9e",
+        "description_snippet": "Build data science and machine learning solutions to enable...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Machine Learning Operations Engineer",
+        "company": "The Athletic",
+        "location": "Remote (US/Canada)",
+        "url": "https://jobs.lever.co/theathletic/131761d5-4711-4afc-bd7c-37070952ad45",
+        "description_snippet": "This role is 100% remote for candidates currently residing in either the United States or Canada...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Scientist",
+        "company": "Sonatype",
+        "location": "Colombia - Remote",
+        "url": "https://jobs.lever.co/sonatype/fd8cd458-210c-4abf-b356-e4696858b73c",
+        "description_snippet": "3+ years of experience in applied data science, machine learning...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Director, AI & Data Science",
+        "company": "LRN Corporation",
+        "location": "Remote (UK, US, India)",
+        "url": "https://apply.workable.com/lrn-corporation/j/4241FBAD99",
+        "description_snippet": "Position: Director, AI & Data Science. Location: Remote UK, US or India...",
+        "source_ats": "workable",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior AI Data Scientist",
+        "company": "MLabs",
+        "location": "Remote - USA, Europe",
+        "url": "https://apply.workable.com/mlabs/j/6256CD625C",
+        "description_snippet": "6+ years in data science, applied ML, or AI-focused software roles...",
+        "source_ats": "workable",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Data Scientist",
+        "company": "Booksy",
+        "location": "Remote",
+        "url": "https://apply.workable.com/booksy-1/j/3B194949DF",
+        "description_snippet": "As a Senior Data Scientist, reporting to the Head of Data Science...",
+        "source_ats": "workable",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Engineer",
+        "company": "Fuku",
+        "location": "Remote",
+        "url": "https://apply.workable.com/fuku/j/DA42226CD4",
+        "description_snippet": "Data Engineer (Remote) Location & Work Arrangement - Remote...",
+        "source_ats": "workable",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Full-Stack Data Engineer (SA Remote)",
+        "company": "NIVA Health",
+        "location": "Remote (SA)",
+        "url": "https://apply.workable.com/niva-health-2/j/7A9F0181D2",
+        "description_snippet": "You have 2+ years' experience in data engineering, analytics engineering...",
+        "source_ats": "workable",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Lead Data Scientist - GenAI",
+        "company": "Blend360",
+        "location": "Hybrid/Remote (India)",
+        "url": "https://jobs.smartrecruiters.com/Blend360/744000109155861-lead-data-scientist-genai",
+        "description_snippet": "Hyderabad, India Employees work in a hybrid mode 3 Days Work From Office and 2 Days Remote...",
+        "source_ats": "smartrecruiters",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Staff Engineer, Machine learning",
+        "company": "Nagarro",
+        "location": "Remote, India",
+        "url": "https://www.smartrecruiters.com/Nagarro1/744000109195721-senior-staff-engineer-machine-learning",
+        "description_snippet": "Senior Staff Engineer, Data Science. Remote, India...",
+        "source_ats": "smartrecruiters",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Data Analyst",
+        "company": "Trustonic",
+        "location": "Remote",
+        "url": "https://jobs.smartrecruiters.com/Trustonic/744000109162610-senior-data-analyst",
+        "description_snippet": "Remote working arrangements to support your lifestyle...",
+        "source_ats": "smartrecruiters",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Data Delivery Expert",
+        "company": "AbbVie",
+        "location": "Hybrid/Remote (USA)",
+        "url": "https://jobs.smartrecruiters.com/AbbVie/3743990011645466-senior-data-delivery-expert-global-commercial-business-technology-solutions-",
+        "description_snippet": "Mettawa, IL, USA Employees work in a hybrid mode 3 days a week/ 2 days WFH/remote...",
+        "source_ats": "smartrecruiters",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Principal Machine Learning Engineer",
+        "company": "ServiceNow",
+        "location": "Flexible/Remote",
+        "url": "https://jobs.smartrecruiters.com/ServiceNow/744000108873105-principal-machine-learning-engineer-gai-search-relevance-ranking-moveworks",
+        "description_snippet": "Work personas (flexible, remote, or required in office)...",
+        "source_ats": "smartrecruiters",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Policy Consultant",
+        "company": "Aurrera Health Group",
+        "location": "Remote (US)",
+        "url": "https://jobs.jobvite.com/aurreahealth/job/o5hEzfwj",
+        "description_snippet": "Experience in data science... Aurrera Health Group is a fully remote organization...",
+        "source_ats": "jobvite",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Low Code Java Developer",
+        "company": "Synergy BIS",
+        "location": "Remote, United States",
+        "url": "https://jobs.jobvite.com/synergy/job/of8Fzfwl",
+        "description_snippet": "A BS degree in Information Technology, Cybersecurity, Data Science...",
+        "source_ats": "jobvite",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Senior Data Scientist",
+        "company": "Forbright Bank",
+        "location": "Remote",
+        "url": "https://jobs.lever.co/forbrightbank/5d04c5cc-8dae-43e2-9457-155dc855854a",
+        "description_snippet": "Bachelor's Degree in Data Science, Statistics, Applied Mathematics...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Scientist, Risk",
+        "company": "Binance",
+        "location": "Remote",
+        "url": "https://jobs.lever.co/binance/6af64497-cf43-4854-80f3-98434f12b9b7/apply",
+        "description_snippet": "Engineering – Data Science /AI... Binance Accelerator Program...",
+        "source_ats": "lever",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Data Analyst, Economics",
+        "company": "Chainlink Labs",
+        "location": "Remote-based",
+        "url": "https://jobs.ashbyhq.com/chainlink-labs/9c9a61ac-5506-4b47-af56-9856c1044e0d",
+        "description_snippet": "Data science and blockchain expertise to shape incentives...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "company": "Skyflow",
+        "location": "Remote - India",
+        "url": "https://jobs.ashbyhq.com/skyflow/2a996c6c-f3c0-44a9-8aac-14cc77b33fc4",
+        "description_snippet": "Data science models; refactor and optimize code; containerize...",
+        "source_ats": "ashbyhq",
+        "date_added": "2026-02-15"
+    }
+]
