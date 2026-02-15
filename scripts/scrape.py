@@ -3,7 +3,7 @@ import json
 import random
 import os
 import datetime
-from playwright.async_api import async_playwright
+from camoufox.async_api import AsyncCamoufox
 
 # ATS Sources for Dorking
 ATS_SOURCES = [
@@ -20,12 +20,6 @@ ATS_SOURCES = [
 one_week_ago = (datetime.date.today() - datetime.timedelta(days=7)).strftime("%Y-%m-%d")
 KEYWORDS = f'"data science" "remote" after:{one_week_ago}'
 
-USER_AGENTS = [
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
-    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.1.1 Safari/605.1.15",
-    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36"
-]
-
 async def main():
     jobs = []
     
@@ -39,15 +33,8 @@ async def main():
                 
     existing_urls = {job["url"] for job in jobs}
 
-    async with async_playwright() as p:
-        # Use a standard browser (Chromium) which is reliable in GH Actions
-        browser = await p.chromium.launch(headless=True)
-        
-        context = await browser.new_context(
-            user_agent=random.choice(USER_AGENTS),
-            viewport={'width': 1280, 'height': 720}
-        )
-        page = await context.new_page()
+    async with AsyncCamoufox(headless=True) as browser:
+        page = await browser.new_page()
         
         for source in ATS_SOURCES:
             base_query = f'{source} {KEYWORDS}'
@@ -56,7 +43,7 @@ async def main():
             # Pagination loop (up to 3 pages per source)
             for page_num in range(3): 
                 start_param = f"&start={page_num * 10}" if page_num > 0 else ""
-                search_url = f"https://www.google.com/search?q={base_query}{start_param}&hl=en"
+                search_url = f"https://www.google.com/search?q={base_query}{start_param}"
                 
                 print(f"  -> Page {page_num + 1}")
                 
@@ -69,17 +56,15 @@ async def main():
                             await page.click("text=Alle akzeptieren")
                         elif await page.is_visible("text=Accept all"):
                             await page.click("text=Accept all")
-                        elif await page.is_visible("button:has-text('Accept all')"):
-                            await page.click("button:has-text('Accept all')")
                     except:
                         pass
                         
-                    await page.wait_for_selector("div.g", timeout=5000)
+                    await page.wait_for_selector("div.g", timeout=8000)
                     
                     # Extract Links
                     links = await page.evaluate('''() => {
                         return Array.from(document.querySelectorAll("div.g a")).map(a => a.href)
-                            .filter(href => !href.includes("google.com") && !href.includes("google.co"));
+                            .filter(href => !href.includes("google.com"));
                     }''')
                     
                     if not links:
@@ -94,7 +79,7 @@ async def main():
                             
                         print(f"    Scraping: {link}")
                         try:
-                            await page.goto(link, timeout=20000)
+                            await page.goto(link, timeout=25000)
                             await asyncio.sleep(2)
                             
                             job_data = await page.evaluate('''() => {
@@ -119,19 +104,17 @@ async def main():
                             else:
                                 print(f"    Skipping irrelevant page: {job_data['title']}")
 
-                            await asyncio.sleep(random.uniform(1, 3))
+                            await asyncio.sleep(random.uniform(2, 4))
                             
                         except Exception as e:
                             print(f"    Error scraping {link}: {e}")
 
                     # Random delay between search pages
-                    await asyncio.sleep(random.uniform(2, 5))
+                    await asyncio.sleep(random.uniform(3, 6))
                 
                 except Exception as e:
                     print(f"  Search page failed: {e}")
                     break
-        
-        await browser.close()
 
     # Save to JSON
     os.makedirs("data", exist_ok=True)
