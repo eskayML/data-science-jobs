@@ -28,7 +28,7 @@
             <p class="mt-2 text-gray-500">Fetching jobs...</p>
         </div>
 
-        <div id="jobs-container" class="space-y-4 hidden">
+        <div id="jobs-container" class="grid grid-cols-2 md:grid-cols-4 gap-4 hidden">
             <!-- Jobs will be injected here -->
         </div>
 
@@ -58,36 +58,35 @@
 
                 jobs.forEach(job => {
                     const card = `
-                        <div class="job-card bg-white p-6 rounded-lg shadow-sm border border-gray-200 transition-all duration-200">
-                            <div class="flex justify-between items-start">
-                                <div>
-                                    <h2 class="text-xl font-semibold text-gray-800">
-                                        <a href="${job.url}" target="_blank" class="hover:text-blue-600 hover:underline">
-                                            ${job.title}
-                                        </a>
-                                    </h2>
-                                    <div class="flex items-center mt-2 text-sm text-gray-600 space-x-4">
-                                        <span class="flex items-center">
-                                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
-                                            ${job.company}
-                                        </span>
-                                        <span class="flex items-center">
-                                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                                            ${job.location}
-                                        </span>
-                                    </div>
+                        <div class="job-card bg-white p-4 rounded-lg shadow-sm border border-gray-200 hover:shadow-md transition-all duration-200 h-full flex flex-col justify-between">
+                            <div class="mb-4">
+                                <h2 class="text-lg font-bold text-gray-900 leading-tight mb-2">
+                                    <a href="${job.url}" target="_blank" class="hover:text-blue-600">
+                                        ${job.title}
+                                    </a>
+                                </h2>
+                                <div class="text-sm text-gray-600 mb-2 font-medium">
+                                    ${job.company}
                                 </div>
-                                <a href="${job.url}" target="_blank" class="px-4 py-2 bg-blue-50 text-blue-600 rounded-md text-sm font-medium hover:bg-blue-100 transition-colors">
-                                    Apply
-                                </a>
+                                <div class="text-xs text-gray-500 flex items-center mb-3">
+                                    <svg class="w-3 h-3 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                    ${job.location}
+                                </div>
+                                <p class="text-xs text-gray-500 line-clamp-3">
+                                    ${job.description_snippet || job.description || 'No description available.'}
+                                </p>
                             </div>
-                            <p class="mt-4 text-gray-600 text-sm leading-relaxed line-clamp-2">
-                                ${job.description_snippet || job.description || 'No description available.'}
-                            </p>
-                            <div class="mt-3 text-xs text-gray-400">
-                                Source: <span class="font-medium text-gray-500">${job.source_ats || job.source_dork || 'Unknown Source'}</span>
-                                <span class="mx-2">•</span>
-                                Found: ${job.date_added || 'Recently'}
+                            
+                            <div class="mt-auto">
+                                <a href="${job.url}" target="_blank" class="block w-full text-center px-3 py-2 bg-blue-50 text-blue-600 rounded hover:bg-blue-100 text-sm font-medium transition-colors mb-3">
+                                    Apply Now
+                                </a>
+                                <div class="flex justify-between items-center text-[10px] text-gray-400 border-t pt-2">
+                                    <span class="truncate max-w-[60%] font-medium text-gray-500" title="${job.source_ats || job.source_dork}">
+                                        ${job.source_ats || job.source_dork || 'Direct'}
+                                    </span>
+                                    <span>${job.date_added || 'Today'}</span>
+                                </div>
                             </div>
                         </div>
                     `;
